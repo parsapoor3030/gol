@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="output.css" rel="stylesheet" />
+    <title>گلخانه سبزینه</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Vazirmatn", sans-serif;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      .slide {
+        display: none;
+      }
+
+      .slide.active {
+        display: flex;
+      }
+    </style>
+  </head>
+
+  <body class="bg-stone-50 text-slate-800">
+    <div class="bg-green-950 text-white text-center py-2 px-4">
+      ارسال سفارش گل و گیاه به سراسر کشور
+    </div>
+
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+      <div
+        class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-extrabold text-green-700">سبزینه</h1>
+
+        <nav class="hidden md:flex gap-7">
+          <a href="#home">خانه</a>
+
+          <a href="#about">درباره ما</a>
+
+          <a href="#services">خدمات</a>
+
+          <a href="#products">محصولات</a>
+
+          <a href="#contact">تماس با ما</a>
+        </nav>
+
+        <a
+          href="#contact"
+          class="hidden md:inline-block bg-green-700 text-white px-5 py-3 rounded-full"
+        >
+          ثبت سفارش
+        </a>
+
+        <button id="menuButton" class="md:hidden text-2xl">☰</button>
+      </div>
+
+      <nav id="mobileMenu" class="hidden md:hidden bg-white p-5">
+        <div class="flex flex-col gap-5">
+          <a href="#home">خانه</a>
+          <a href="#about">درباره ما</a>
+          <a href="#services">خدمات</a>
+          <a href="#products">محصولات</a>
+          <a href="#contact">تماس با ما</a>
+        </div>
+      </nav>
+    </header>
+
+    <section id="home" class="relative overflow-hidden">
+      <div
+        class="slide active min-h-[500px] items-center bg-gradient-to-l from-green-950 to-green-600"
+      >
+        <div
+          class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-center"
+        >
+          <div class="text-white">
+            <span class="bg-white/20 px-4 py-2 rounded-full">
+              طبیعت را به خانه بیاورید
+            </span>
+
+            <h2
+              class="text-4xl md:text-6xl font-extrabold mt-7 leading-relaxed"
+            >
+              رشد سبز، زندگی زیباتر
+            </h2>
+
+            <p class="mt-6 leading-9">
+              بهترین گل‌ها و گیاهان آپارتمانی را از گلخانه سبزینه تهیه کنید.
+            </p>
+
+            <a
+              href="#products"
+              class="inline-block mt-8 bg-lime-400 text-green-950 px-7 py-3 rounded-full"
+            >
+              مشاهده محصولات
+            </a>
+          </div>
+
+          <div class="text-center text-9xl">🌿</div>
+        </div>
+      </div>
+
+      <div
+        class="slide min-h-125 items-center bg-linear-to-l from-emerald-950 to-teal-600"
+      >
+        <div
+          class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-center"
+        >
+          <div class="text-white">
+            <h2 class="text-4xl md:text-6xl font-extrabold">
+              فضای خود را سبزتر کنید
+            </h2>
+
+            <p class="mt-6 leading-9">انتخابی زیبا برای خانه و محل کار شما.</p>
+
+            <a
+              href="#services"
+              class="inline-block mt-8 bg-white text-green-900 px-7 py-3 rounded-full"
+            >
+              خدمات ما
+            </a>
+          </div>
+
+          <div class="text-center text-9xl">🪴</div>
+        </div>
+      </div>
+
+      <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3">
+        <button
+          class="slider-dot bg-white w-3 h-3 rounded-full"
+          data-index="0"
+        ></button>
+
+        <button
+          class="slider-dot bg-white/40 w-3 h-3 rounded-full"
+          data-index="1"
+        ></button>
+      </div>
+    </section>
+
+    <section id="about" class="max-w-7xl mx-auto px-5 py-20">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <!-- معرفی گلخانه -->
+        <div>
+          <span class="text-green-700 font-bold"> درباره گلخانه سبزینه </span>
+
+          <h2 class="text-3xl font-extrabold mt-4 leading-relaxed">
+            ما به رشد و طراوت باور داریم
+          </h2>
+
+          <p class="text-slate-600 mt-5 leading-9">
+            گلخانه سبزینه با هدف تولید و عرضه گیاهان سالم و باکیفیت فعالیت
+            می‌کند. تلاش ما ایجاد فضایی زیبا و سرسبز برای شماست.
+          </p>
+
+          <a href="#contact" class="inline-block mt-6 text-green-700 font-bold">
+            ارتباط با ما ←
+          </a>
+        </div>
+
+        <!-- آمار گلخانه -->
+        <div class="grid grid-cols-2 gap-5">
+          <div class="bg-green-100 p-8 rounded-3xl text-center">
+            <h3 class="text-4xl font-extrabold text-red-400">۱۲+</h3>
+
+            <p class="mt-3 text-slate-600">سال تجربه</p>
+          </div>
+
+          <div class="bg-lime-100 p-8 rounded-3xl text-center">
+            <h3 class="text-4xl font-extrabold text-green-800">۵۰۰+</h3>
+
+            <p class="mt-3 text-slate-600">نوع گیاه</p>
+          </div>
+
+          <div class="bg-lime-100 p-8 rounded-3xl text-center">
+            <h3 class="text-4xl font-extrabold text-green-800">۳۰۰۰+</h3>
+
+            <p class="mt-3 text-slate-600">مشتری راضی</p>
+          </div>
+
+          <div class="bg-green-100 p-8 rounded-3xl text-center">
+            <h3 class="text-4xl font-extrabold text-green-800">۲۴/۷</h3>
+
+            <p class="mt-3 text-slate-600">پشتیبانی</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="bg-white py-20">
+      <div class="max-w-7xl mx-auto px-5">
+        <div class="text-center mb-12">
+          <span class="text-green-700 font-bold"> خدمات ما </span>
+
+          <h2 class="text-3xl font-extrabold mt-4">
+            خدمات تخصصی گلخانه سبزینه
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-7">
+          <!-- کارت اول -->
+          <div
+            class="border border-stone-200 p-7 rounded-3xl hover:shadow-xl transition"
+          >
+            <div class="text-5xl">🌱</div>
+
+            <h3 class="text-xl font-bold mt-5">تولید و پرورش</h3>
+
+            <p class="text-slate-600 mt-4 leading-8">
+              پرورش انواع گل‌های زینتی و گیاهان آپارتمانی با کیفیت بالا.
+            </p>
+          </div>
+
+          <!-- کارت دوم -->
+          <div
+            class="border border-stone-200 p-7 rounded-3xl hover:shadow-xl transition"
+          >
+            <div class="text-5xl">🪴</div>
+
+            <h3 class="text-xl font-bold mt-5">طراحی فضای سبز</h3>
+
+            <p class="text-slate-600 mt-4 leading-8">
+              طراحی و چیدمان گیاهان برای خانه، محل کار و محیط‌های تجاری.
+            </p>
+          </div>
+
+          <!-- کارت سوم -->
+          <div
+            class="border border-stone-200 p-7 rounded-3xl hover:shadow-xl transition"
+          >
+            <div class="text-5xl">💧</div>
+
+            <h3 class="text-xl font-bold mt-5">مشاوره نگهداری</h3>
+
+            <p class="text-slate-600 mt-4 leading-8">
+              ارائه راهنمایی تخصصی درباره آبیاری، نور و تغذیه گیاهان.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="max-w-7xl mx-auto px-5 py-20">
+      <div class="text-center mb-12">
+        <span class="text-green-700 font-bold"> محصولات ما </span>
+
+        <h2 class="text-3xl font-extrabold mt-4">محصولات گلخانه سبزینه</h2>
+      </div>
+
+      <!-- دکمه‌های فیلتر -->
+      <div class="flex flex-wrap justify-center gap-4 mb-10">
+        <button
+          class="filter-button bg-green-700 text-white px-5 py-2 rounded-full"
+          data-filter="all"
+        >
+          همه
+        </button>
+
+        <button
+          class="filter-button bg-white px-5 py-2 rounded-full"
+          data-filter="indoor"
+        >
+          گیاهان آپارتمانی
+        </button>
+
+        <button
+          class="filter-button bg-white px-5 py-2 rounded-full"
+          data-filter="flower"
+        >
+          گل‌های زینتی
+        </button>
+
+        <button
+          class="filter-button bg-white px-5 py-2 rounded-full"
+          data-filter="tools"
+        >
+          لوازم گلخانه
+        </button>
+      </div>
+
+      <!-- کارت‌های محصولات -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div
+          class="product-card bg-white rounded-3xl overflow-hidden shadow-sm"
+          data-category="indoor"
+        >
+          <div
+            class="bg-green-100 h-48 flex items-center justify-center text-7xl"
+          >
+            🪴
+          </div>
+
+          <div class="p-5">
+            <h3 class="font-bold text-lg">زاموفیلیا</h3>
+
+            <p class="text-slate-500 text-sm mt-2">گیاه آپارتمانی مقاوم</p>
+
+            <p class="text-green-800 font-extrabold mt-4">۴۵۰,۰۰۰ تومان</p>
+          </div>
+        </div>
+
+        <div
+          class="product-card bg-white rounded-3xl overflow-hidden shadow-sm"
+          data-category="flower"
+        >
+          <div
+            class="bg-pink-100 h-48 flex items-center justify-center text-7xl"
+          >
+            🌺
+          </div>
+
+          <div class="p-5">
+            <h3 class="font-bold text-lg">آنتوریوم</h3>
+
+            <p class="text-slate-500 text-sm mt-2">گل زینتی زیبا</p>
+
+            <p class="text-green-800 font-extrabold mt-4">۶۲۰,۰۰۰ تومان</p>
+          </div>
+        </div>
+
+        <div
+          class="product-card bg-white rounded-3xl overflow-hidden shadow-sm"
+          data-category="indoor"
+        >
+          <div
+            class="bg-lime-100 h-48 flex items-center justify-center text-7xl"
+          >
+            🌿
+          </div>
+
+          <div class="p-5">
+            <h3 class="font-bold text-lg">پتوس</h3>
+
+            <p class="text-slate-500 text-sm mt-2">مناسب خانه و محل کار</p>
+
+            <p class="text-green-800 font-extrabold mt-4">۱۸۰,۰۰۰ تومان</p>
+          </div>
+        </div>
+
+        <div
+          class="product-card bg-white rounded-3xl overflow-hidden shadow-sm"
+          data-category="tools"
+        >
+          <div
+            class="bg-amber-100 h-48 flex items-center justify-center text-7xl"
+          >
+            🏺
+          </div>
+
+          <div class="p-5">
+            <h3 class="font-bold text-lg">گلدان سرامیکی</h3>
+
+            <p class="text-slate-500 text-sm mt-2">مناسب دکوراسیون</p>
+
+            <p class="text-green-800 font-extrabold mt-4">۲۵۰,۰۰۰ تومان</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================== -->
+
+    <section class="bg-green-800 text-white text-center px-5 py-20">
+      <h2 class="text-3xl font-extrabold">آماده‌اید فضای خود را سبزتر کنید؟</h2>
+
+      <p class="mt-5 leading-8 text-green-100">
+        برای انتخاب بهترین گیاهان با کارشناسان ما تماس بگیرید.
+      </p>
+
+      <a
+        href="#contact"
+        class="inline-block mt-8 bg-lime-400 text-green-950 px-8 py-3 rounded-full font-bold hover:bg-lime-300"
+      >
+        دریافت مشاوره
+      </a>
+    </section>
+
+    <section id="contact" class="max-w-7xl mx-auto px-5 py-20">
+      <div class="text-center mb-12">
+        <span class="text-green-700 font-bold"> ارتباط با ما </span>
+
+        <h2 class="text-3xl font-extrabold mt-4">با ما در ارتباط باشید</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10">
+        <!-- فرم تماس -->
+        <form id="contactForm" class="bg-white p-8 rounded-3xl shadow-sm">
+          <label for="name" class="block font-bold mb-2">
+            نام و نام خانوادگی
+          </label>
+
+          <input
+            type="text"
+            id="name"
+            required
+            placeholder="نام خود را وارد کنید"
+            class="w-full border rounded-xl p-3 mb-5 outline-none focus:border-green-600"
+          />
+
+          <label for="phone" class="block font-bold mb-2"> شماره تماس </label>
+
+          <input
+            type="tel"
+            id="phone"
+            required
+            placeholder="شماره تماس"
+            class="w-full border rounded-xl p-3 mb-5 outline-none focus:border-green-600"
+          />
+
+          <label for="message" class="block font-bold mb-2"> پیام شما </label>
+
+          <textarea
+            id="message"
+            required
+            rows="5"
+            placeholder="پیام خود را بنویسید"
+            class="w-full border rounded-xl p-3 mb-5 outline-none focus:border-green-600"
+          ></textarea>
+
+          <button
+            type="submit"
+            class="w-full bg-green-700 text-white py-3 rounded-xl font-bold hover:bg-green-800"
+          >
+            ارسال پیام
+          </button>
+
+          <p id="formMessage" class="hidden mt-4 text-green-700"></p>
+        </form>
+
+        <!-- اطلاعات تماس -->
+        <div class="bg-green-50 rounded-3xl p-8">
+          <h3 class="text-xl font-bold">اطلاعات گلخانه</h3>
+
+          <p class="mt-6 leading-9">نشانی: تهران، خیابان نمونه، پلاک ۱۲</p>
+
+          <p class="mt-4">تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
+
+          <p class="mt-4">ایمیل: info@sabzineh.ir</p>
+
+          <p class="mt-4">ساعات کاری: شنبه تا پنجشنبه، ۹ تا ۱۸</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-slate-950 text-white px-5 py-12">
+      <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-10">
+        <!-- معرفی برند -->
+        <div>
+          <h2 class="text-2xl font-extrabold text-lime-400">سبزینه</h2>
+
+          <p class="mt-5 text-slate-300 leading-8">
+            همراه شما برای ساختن فضایی سبزتر و زیباتر.
+          </p>
+        </div>
+
+        <!-- لینک‌های سایت -->
+        <div>
+          <h3 class="font-bold text-lg">دسترسی سریع</h3>
+
+          <div class="flex flex-col gap-4 mt-5 text-slate-300">
+            <a href="#home">خانه</a>
+            <a href="#about">درباره ما</a>
+            <a href="#services">خدمات</a>
+            <a href="#products">محصولات</a>
+          </div>
+        </div>
+
+        <!-- اطلاعات تماس -->
+        <div>
+          <h3 class="font-bold text-lg">تماس با ما</h3>
+
+          <p class="mt-5 text-slate-300 leading-8">
+            تلفن: ۰۲۱-۱۲۳۴۵۶۷۸
+            <br />
+            ایمیل: info@sabzineh.ir
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="max-w-7xl mx-auto border-t border-slate-700 mt-10 pt-6 text-center text-slate-400 text-sm"
+      >
+        تمام حقوق این وب‌سایت محفوظ است.
+      </div>
+    </footer>
+
+    <script>
+      // ==================================
+      // 1. منوی موبایل
+      // ==================================
+
+      const menuButton = document.getElementById("menuButton");
+
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      menuButton.addEventListener("click", function () {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // بستن منو بعد از انتخاب لینک
+
+      mobileMenu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          mobileMenu.classList.add("hidden");
+        });
+      });
+
+      // ==================================
+      // 2. اسلایدر
+      // ==================================
+
+      const slides = document.querySelectorAll(".slide");
+
+      const dots = document.querySelectorAll(".slider-dot");
+
+      let currentSlide = 0;
+
+      function showSlide(index) {
+        slides.forEach(function (slide, i) {
+          slide.classList.toggle("active", i === index);
+        });
+
+        dots.forEach(function (dot, i) {
+          dot.classList.toggle("bg-white", i === index);
+
+          dot.classList.toggle("bg-white/40", i !== index);
+        });
+
+        currentSlide = index;
+      }
+
+      // کنترل دستی اسلایدر
+
+      dots.forEach(function (dot) {
+        dot.addEventListener("click", function () {
+          showSlide(Number(dot.dataset.index));
+        });
+      });
+
+      // تغییر خودکار اسلاید هر 5 ثانیه
+
+      setInterval(function () {
+        showSlide((currentSlide + 1) % slides.length);
+      }, 5000);
+
+      // ==================================
+      // 3. فیلتر محصولات
+      // ==================================
+
+      const filterButtons = document.querySelectorAll(".filter-button");
+
+      const productCards = document.querySelectorAll(".product-card");
+
+      filterButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          const selectedCategory = button.dataset.filter;
+
+          // تغییر ظاهر دکمه انتخاب‌شده
+
+          filterButtons.forEach(function (item) {
+            item.classList.remove("bg-green-700", "text-white");
+
+            item.classList.add("bg-white", "text-slate-700");
+          });
+
+          button.classList.add("bg-green-700", "text-white");
+
+          button.classList.remove("bg-white", "text-slate-700");
+
+          // نمایش محصولات مرتبط
+
+          productCards.forEach(function (card) {
+            const category = card.dataset.category;
+
+            const shouldShow =
+              selectedCategory === "all" || category === selectedCategory;
+
+            card.classList.toggle("hidden", !shouldShow);
+          });
+        });
+      });
+
+      // ==================================
+      // 4. فرم تماس
+      // ==================================
+
+      const contactForm = document.getElementById("contactForm");
+
+      const formMessage = document.getElementById("formMessage");
+
+      contactForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        formMessage.textContent = "پیام شما در نسخه نمایشی ثبت شد.";
+
+        formMessage.classList.remove("hidden");
+
+        contactForm.reset();
+      });
+    </script>
+  </body>
+</html>
